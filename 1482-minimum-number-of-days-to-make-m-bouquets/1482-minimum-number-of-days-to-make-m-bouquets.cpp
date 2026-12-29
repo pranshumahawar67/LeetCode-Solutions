@@ -1,4 +1,3 @@
-auto init = atexit([]() { ofstream("display_runtime.txt") << "0"; });
 class Solution {
 public:
     bool check_ful(vector<int>& bloomDay,int mid,int m,int k){
