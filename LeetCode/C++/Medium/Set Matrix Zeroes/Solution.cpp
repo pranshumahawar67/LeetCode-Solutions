@@ -1,5 +1,6 @@
 class Solution {
 public:
+    
     void setZeroes(vector<vector<int>>& matrix) {
         int n=matrix.size(),m=matrix[0].size();
         vector<int>roww(n,0);
@@ -22,3 +23,4 @@ public:
         }
     }
 };
+

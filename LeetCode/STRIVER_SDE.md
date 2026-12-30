@@ -10,7 +10,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 ## Checklist
 
 ### 📂 Arrays & Matrix
-- [x] [Set Matrix Zeroes](./C++/Medium/73. Set Matrix Zeroes/)
+- [x] [Set Matrix Zeroes](./C++/Medium/Set Matrix Zeroes/)
 - [ ] Pascal's Triangle
 - [ ] Next Permutation
 - [ ] Maximum Subarray
