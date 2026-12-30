@@ -1,14 +1,19 @@
 class Solution {
 public:
     vector<vector<int>> transpose(vector<vector<int>>& matrix) {
-        //2 loop
-        int n=matrix.size();
-        vector<vector<int>> ans(n, vector<int>(n,0));
-        for(int i=0;i<n;i++){
-            for(int j=0;j<matrix.size();j++){
-                matrix[i][j]=ans[j][i];
+        int n = matrix.size();
+        int m = matrix[0].size();
+        
+        // Swap dimensions: m rows, n columns
+        vector<vector<int>> ans(m, vector<int>(n, 0));
+        
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < m; j++) {
+                // Swap indices safely within bounds
+                ans[j][i] = matrix[i][j];
             }
         }
+        
         return ans;
     }
 };
