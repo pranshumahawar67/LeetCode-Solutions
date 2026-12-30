@@ -3,7 +3,7 @@
 Track your progress on the Grind 75 coding interview preparation list.
 
 ## Progress
-- **Completed:** 2 / 75 (2.7%)
+- **Completed:** 3 / 75 (4.0%)
 
 ---
 
@@ -67,7 +67,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [ ] Reorder List
 
 ### 📂 Matrix
-- [ ] Set Matrix Zeroes
+- [x] [Set Matrix Zeroes](./C++/Medium/Set Matrix Zeroes/)
 - [x] [Spiral Matrix](./C++/Medium/54. Spiral Matrix/)
 - [x] [Rotate Image](./C++/Medium/48. Rotate Image/)
 - [ ] Word Search
