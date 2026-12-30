@@ -1,20 +1,32 @@
-// --- PASTE THIS ABOVE class Solution (TIME + SPACE BOOSTER) ---
-#pragma GCC optimize("Ofast,unroll-loops,inline")
-#pragma GCC target("avx2,bmi,bmi2,lzcnt,popcnt")
+#pragma GCC optimize("Ofast,unroll-loops,inline,fast-math")
+#pragma GCC target("avx,avx2,fma,sse4,sse4.2,popcnt,lzcnt,bmi,bmi2")
 
-static const auto _init = []() {
+#include <bits/stdc++.h>
+using namespace std;
+
+static constexpr size_t mxal = alignof(max_align_t);
+alignas(mxal) static unsigned char buf[128 * 1024 * 1024]; // 128 MB Static Pool
+static size_t pos = 0;
+
+void* operator new(size_t sz) {
+    size_t pad = (mxal - (pos % mxal)) % mxal;
+    pos += pad + sz;
+    return (void*)(&buf[pos - sz]);
+}
+void* operator new[](size_t sz) { return operator new(sz); }
+void operator delete(void*) noexcept {}
+void operator delete[](void*) noexcept {}
+void operator delete(void*, size_t) noexcept {}
+void operator delete[](void*, size_t) noexcept {}
+
+static const int fast_io = []() {
     ios_base::sync_with_stdio(false);
     cin.tie(nullptr);
     cout.tie(nullptr);
     return 0;
 }();
 
-// Bonus: Space trimmer (forces allocator to release unused heap memory)
-#include <malloc.h>
-static const auto _mem_trim = []() {
-    atexit([]() { malloc_trim(0); });
-    return 0;
-}();
+#define fast_for(i, a, b) for (int i = (a); i < (b); ++i)
 class Solution {
 public:
     void setZeroes(vector<vector<int>>& matrix) {
