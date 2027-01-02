@@ -6,10 +6,8 @@ public:
         });
         int units=0;
         for(int i=0;i<boxTypes.size();i++){
-            while(boxTypes[i][0]!=0 && truckSize!=0){
-                truckSize--,boxTypes[i][0]--;
-                units+=boxTypes[i][1];
-            }
+            units+=min(truckSize,boxTypes[i][0])*boxTypes[i][1];
+            truckSize-=min(truckSize,boxTypes[i][0]);
         }
         return units;
     }
