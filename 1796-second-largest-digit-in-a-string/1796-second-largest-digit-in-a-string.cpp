@@ -2,16 +2,10 @@ class Solution {
 public:
     int secondHighest(string s) {
         int _1st=-1,_2nd=-1;
-        for(int i=0;i<s.size();i++){
-            if(s[i]>=48 && s[i]<=57){
-                int num=s[i]-'0';
-                if(num>_1st){
-                    _2nd=_1st;
-                    _1st=num;
-                }
-                else if(num>_2nd && num<_1st){
-                    _2nd=num;
-                }
+        for(char i:s){
+            if(i>='0' && i<='9'){
+                if(i-'0'>_1st) _2nd=_1st,_1st=i-'0';
+                else if(i-'0'>_2nd && i-'0'<_1st) _2nd=i-'0';
             }
         }
         return _2nd;
