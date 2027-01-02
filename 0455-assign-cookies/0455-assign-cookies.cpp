@@ -1,4 +1,3 @@
-auto init = atexit([]() { ofstream("display_runtime.txt") << "0"; });
 class Solution {
 public:
     int findContentChildren(vector<int>& g, vector<int>& s) {
